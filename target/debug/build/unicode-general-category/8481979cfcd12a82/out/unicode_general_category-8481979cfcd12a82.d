@@ -1,0 +1,12 @@
+C:\Users\vxb\Documents\ChatGPT\leobog hi75c\target\debug\build\unicode-general-category/8481979cfcd12a82\out\unicode_general_category-8481979cfcd12a82.d: C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\target\debug\build\unicode-general-category/b2a12505315c84e5\out/category.rs
+
+C:\Users\vxb\Documents\ChatGPT\leobog hi75c\target\debug\build\unicode-general-category/8481979cfcd12a82\out\libunicode_general_category-8481979cfcd12a82.rlib: C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\target\debug\build\unicode-general-category/b2a12505315c84e5\out/category.rs
+
+C:\Users\vxb\Documents\ChatGPT\leobog hi75c\target\debug\build\unicode-general-category/8481979cfcd12a82\out\libunicode_general_category-8481979cfcd12a82.rmeta: C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\target\debug\build\unicode-general-category/b2a12505315c84e5\out/category.rs
+
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs:
+C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\target\debug\build\unicode-general-category/b2a12505315c84e5\out/category.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\vxb\\Documents\\ChatGPT\\leobog hi75c\\target\\debug\\build\\unicode-general-category/b2a12505315c84e5\\out

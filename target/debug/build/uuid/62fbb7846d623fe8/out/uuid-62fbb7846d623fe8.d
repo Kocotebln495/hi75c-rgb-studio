@@ -1,0 +1,13 @@
+C:\Users\vxb\Documents\ChatGPT\leobog hi75c\target\debug\build\uuid/62fbb7846d623fe8\out\uuid-62fbb7846d623fe8.d: C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\lib.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\macros.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\builder.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\non_nil.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\fmt.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external.rs
+
+C:\Users\vxb\Documents\ChatGPT\leobog hi75c\target\debug\build\uuid/62fbb7846d623fe8\out\libuuid-62fbb7846d623fe8.rmeta: C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\lib.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\macros.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\builder.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\non_nil.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\fmt.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external.rs
+
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\lib.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\macros.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\builder.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\error.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\non_nil.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\parser.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\fmt.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\timestamp.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-1.29.3\src\external.rs:

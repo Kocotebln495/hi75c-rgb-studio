@@ -1,0 +1,14 @@
+C:\Users\vxb\Documents\ChatGPT\leobog hi75c\target\debug\build\serde/0393ba67b819e13f\out\serde-0393ba67b819e13f.d: C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\target\debug\build\serde/d12e3e45a361b0d6\out/private.rs
+
+C:\Users\vxb\Documents\ChatGPT\leobog hi75c\target\debug\build\serde/0393ba67b819e13f\out\libserde-0393ba67b819e13f.rlib: C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\target\debug\build\serde/d12e3e45a361b0d6\out/private.rs
+
+C:\Users\vxb\Documents\ChatGPT\leobog hi75c\target\debug\build\serde/0393ba67b819e13f\out\libserde-0393ba67b819e13f.rmeta: C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\target\debug\build\serde/d12e3e45a361b0d6\out/private.rs
+
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs:
+C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\target\debug\build\serde/d12e3e45a361b0d6\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\vxb\\Documents\\ChatGPT\\leobog hi75c\\target\\debug\\build\\serde/d12e3e45a361b0d6\\out

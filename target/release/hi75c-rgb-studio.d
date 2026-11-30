@@ -1,0 +1,1 @@
+C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\target\release\hi75c-rgb-studio.exe: C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\src\device.rs C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\src\main.rs C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\src\model.rs C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\src\project_io.rs C:\Users\vxb\Documents\ChatGPT\leobog\ hi75c\src\ui.rs

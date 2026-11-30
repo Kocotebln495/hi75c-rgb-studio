@@ -1,0 +1,11 @@
+C:\Users\vxb\Documents\ChatGPT\leobog hi75c\target\debug\build\peniko/e553f1a9d44d81c8\out\peniko-e553f1a9d44d81c8.d: C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\lib.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\blend.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\brush.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\gradient.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\image.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\style.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\impl_bytemuck.rs
+
+C:\Users\vxb\Documents\ChatGPT\leobog hi75c\target\debug\build\peniko/e553f1a9d44d81c8\out\libpeniko-e553f1a9d44d81c8.rmeta: C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\lib.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\blend.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\brush.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\gradient.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\image.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\style.rs C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\impl_bytemuck.rs
+
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\lib.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\blend.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\brush.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\gradient.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\image.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\style.rs:
+C:\Users\vxb\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\peniko-0.6.1\src\impl_bytemuck.rs:
